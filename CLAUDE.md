@@ -1,3 +1,9 @@
+## Oturum kuralları
+
+- Kullanıcıya her zaman Türkçe cevap ver.
+- Oturum başında `graphify-out` yoksa graphifyy'yi kur (`pip install graphifyy`) ve
+  `graphify extract trade-bot --code-only` ile haritayı çıkar.
+
 ## graphify (isteğe bağlı kod grafiği)
 
 Bu depoda graphify becerisi kurulu (`.claude/skills/graphify/`). Grafik depoya **konmaz** (`graphify-out/`
